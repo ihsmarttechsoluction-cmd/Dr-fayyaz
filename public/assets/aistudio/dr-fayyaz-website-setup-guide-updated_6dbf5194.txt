@@ -1,0 +1,40 @@
+# Dr. Muhammad Fayyaz Urologist Lahore — WordPress Setup Guide
+
+## Contact details preconfigured in this updated theme
+- Clinic phone / WhatsApp: +92 312 4165202
+- Appointment email: info.drfayyaz.urologist@gmail.com
+
+## Clinic schedule displayed on the website
+1. Iqra Medical Complex — Monday to Saturday, 7:00 PM–9:00 PM
+2. Farooq Hospital, DHA — Tuesday and Thursday, 4:00 PM–6:00 PM
+3. Farooq Hospital, Allama Iqbal Town — Monday, Wednesday and Saturday, 4:00 PM–6:00 PM
+
+Please verify the hospital/branch names, schedule, and any holiday changes before publishing.
+
+## Install the theme
+1. Buy a domain and hosting from a reputable provider. Choose a plan supporting current WordPress and PHP, SSL/HTTPS, backups, and email/SMTP setup.
+2. Install WordPress on the domain and enable SSL/HTTPS.
+3. Download the ZIP package `dr-fayyaz-urology-wordpress-theme-updated.zip`.
+4. In WordPress Dashboard, go to Appearance → Themes → Add New Theme → Upload Theme.
+5. Upload the ZIP, install it, and activate it.
+6. Open Appearance → Customize → Dr Fayyaz Website Details. Confirm phone, WhatsApp, appointment email, address, and verified qualifications. Save/publish.
+7. Add the clinic's exact Google Maps embed URL to the Customizer. The supplied details identify hospital/branch names but do not provide verified street addresses or map embed URLs, so the map is intentionally left unconfigured.
+8. Configure WordPress email delivery using a reputable SMTP plugin and the clinic mailbox. Submit a test appointment and confirm it arrives. Check spam folders too.
+9. Add an SEO plugin such as Yoast SEO or Rank Math. Configure site title, meta descriptions, XML sitemap, and relevant structured data. Connect Google Search Console and submit the sitemap.
+10. Test mobile layout, links, WhatsApp, appointment email, language toggle, map, page speed, and backups before launch.
+
+## Domain name ideas (availability not checked)
+- drmuhammadfayyaz.com
+- drfayyazurologist.com
+- drfayyaz.com.pk
+
+Purchase the domain under the clinic/owner's account and enable auto-renewal and two-factor authentication.
+
+## Before public launch
+- Verify exact medical qualifications, professional registration details, services offered, clinic branch names, schedules, and contact information.
+- Add separate About, Treatments, Appointment/Contact, Privacy Policy, and Medical Disclaimer pages. The starter theme currently provides a homepage-style layout; these pages still need to be created.
+- Publish only genuine patient reviews with permission. The reviews area is a placeholder, not fabricated testimonials.
+- Add a privacy notice and secure handling/retention process for appointment requests. The form asks for minimal information; patients should not submit detailed medical histories.
+- Configure anti-spam protection, backups, security updates, and reliable email delivery.
+- The English/Urdu toggle covers the starter homepage copy only. For SEO-friendly separate English and Urdu pages, use a multilingual plugin and have the Urdu medical copy professionally reviewed.
+- Appointment form submissions are requests only; the clinic must contact the patient and confirm availability.
